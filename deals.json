@@ -1,6 +1,6 @@
 {
   "source": "https://secretflights.co.il/flight-deals/",
-  "updated_at": "2026-12-07T05:28:34.974424+00:00",
+  "updated_at": "2026-12-07T17:59:14.799884+00:00",
   "deals_count": 12,
   "deals": [
     {
@@ -10,70 +10,70 @@
       "url": "https://secretflights.co.il/last-minute-flights/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות וויז אייר מגוון חודשים $64",
-      "destination": "וויז אייר",
-      "price_usd": 64,
-      "url": "https://secretflights.co.il/wizz-air-flights/"
+      "raw_text": "פורסם לפני 16 שעות טיסות לשוקי כריסמס נובמבר 2026 דצמבר 2026 $111",
+      "destination": "שוקי כריסמס",
+      "price_usd": 111,
+      "url": "https://secretflights.co.il/flights-to-christmas-markets/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות ללרנקה דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $93",
-      "destination": "לרנקה",
-      "price_usd": 93,
-      "url": "https://secretflights.co.il/flights-to-larnaca/"
-    },
-    {
-      "raw_text": "פורסם לפני יום 1 טיסות לצרפת מגוון חודשים $150",
+      "raw_text": "פורסם לפני 2 ימים טיסות לצרפת מגוון חודשים $151",
       "destination": "צרפת",
-      "price_usd": 150,
+      "price_usd": 151,
       "url": "https://secretflights.co.il/flights-to-france/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לטביליסי ינואר 2027 פברואר 2027 מרץ 2027 אפריל 2027 $154",
-      "destination": "טביליסי",
-      "price_usd": 154,
-      "url": "https://secretflights.co.il/flights-to-tbilisi/"
+      "raw_text": "פורסם לפני 7 שעות טיסות לרודוס יוני 2027 יולי 2027 $160",
+      "destination": "רודוס",
+      "price_usd": 160,
+      "url": "https://secretflights.co.il/flights-to-rhodes/"
     },
     {
-      "raw_text": "פורסם לפני 19 שעות טיסות למונטנגרו אפריל 2027 מאי 2027 יוני 2027 $170",
+      "raw_text": "פורסם לפני יום 1 טיסות למונטנגרו אפריל 2027 מאי 2027 יוני 2027 $176",
       "destination": "מונטנגרו",
-      "price_usd": 170,
+      "price_usd": 176,
       "url": "https://secretflights.co.il/flights-to-montenegro/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לבאקו ינואר 2027 פברואר 2027 $230",
+      "raw_text": "פורסם לפני 2 ימים טיסות לבאקו ינואר 2027 פברואר 2027 $232",
       "destination": "באקו",
-      "price_usd": 230,
+      "price_usd": 232,
       "url": "https://secretflights.co.il/flights-to-baku"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לניו יורק אפריל 2027 $658",
+      "raw_text": "פורסם לפני 2 ימים טיסות לניו יורק אפריל 2027 $659",
       "destination": "ניו יורק",
-      "price_usd": 658,
+      "price_usd": 659,
       "url": "https://secretflights.co.il/flights-to-new-york/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לצ'אנג מאי דצמבר 2026 $713",
-      "destination": "צ'אנג",
-      "price_usd": 713,
-      "url": "https://secretflights.co.il/flights-to-chiang-mai/"
-    },
-    {
-      "raw_text": "פורסם לפני 3 ימים טיסות למאוריציוס ינואר 2027 פברואר 2027 מרץ 2027 $713",
+      "raw_text": "פורסם לפני 3 ימים טיסות למאוריציוס ינואר 2027 פברואר 2027 מרץ 2027 $714",
       "destination": "מאוריציוס",
-      "price_usd": 713,
+      "price_usd": 714,
       "url": "https://secretflights.co.il/flights-to-mauritius"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לפוקט ספטמבר 2027 אוקטובר 2027 נובמבר 2027 $738",
+      "raw_text": "פורסם לפני 2 ימים טיסות לצ'אנג מאי דצמבר 2026 $725",
+      "destination": "צ'אנג",
+      "price_usd": 725,
+      "url": "https://secretflights.co.il/flights-to-chiang-mai/"
+    },
+    {
+      "raw_text": "פורסם לפני 3 ימים טיסות לפוקט ספטמבר 2027 אוקטובר 2027 נובמבר 2027 $739",
       "destination": "פוקט",
-      "price_usd": 738,
+      "price_usd": 739,
       "url": "https://secretflights.co.il/flights-to-phuket/"
     },
     {
-      "raw_text": "פורסם לפני 13 שעות טיסות לדרום אמריקה פברואר 2027 $772",
+      "raw_text": "פורסם לפני יום 1 טיסות לדרום אמריקה פברואר 2027 $768",
       "destination": "דרום אמריקה",
-      "price_usd": 772,
+      "price_usd": 768,
       "url": "https://secretflights.co.il/flights-to-south-america/"
+    },
+    {
+      "raw_text": "פורסם לפני 2 שעות טיסות ללוס אנג'לס דצמבר 2026 ינואר 2027 פברואר 2027 $948",
+      "destination": "לוס אנג'לס",
+      "price_usd": 948,
+      "url": "https://secretflights.co.il/flights-to-los-angeles/"
     }
   ]
 }
