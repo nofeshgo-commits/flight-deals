@@ -1,55 +1,55 @@
 {
   "source": "https://secretflights.co.il/flight-deals/",
-  "updated_at": "2026-12-14T00:21:52.528324+00:00",
+  "updated_at": "2026-12-14T18:15:28.315564+00:00",
   "deals_count": 12,
   "deals": [
     {
-      "raw_text": "פורסם לפני יום 1 טיסות סופ\"ש מגוון חודשים $64",
+      "raw_text": "פורסם לפני 2 ימים טיסות סופ\"ש מגוון חודשים $64",
       "destination": "סופ\"ש",
       "price_usd": 64,
       "url": "https://secretflights.co.il/weekend-flights/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לנאפולי ינואר 2027 פברואר 2027 $73",
+      "raw_text": "פורסם לפני 3 ימים טיסות לנאפולי ינואר 2027 פברואר 2027 $77",
       "destination": "נאפולי",
-      "price_usd": 73,
+      "price_usd": 77,
       "url": "https://secretflights.co.il/flights-to-naples/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לפאפוס דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $84",
+      "raw_text": "פורסם לפני 2 ימים טיסות לפאפוס דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $91",
       "destination": "פאפוס",
-      "price_usd": 84,
+      "price_usd": 91,
       "url": "https://secretflights.co.il/flights-to-paphos/"
     },
     {
-      "raw_text": "פורסם לפני 13 שעות טיסות למילאנו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $91",
+      "raw_text": "פורסם לפני יום 1 טיסות למילאנו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $92",
       "destination": "מילאנו",
-      "price_usd": 91,
+      "price_usd": 92,
       "url": "https://secretflights.co.il/flights-to-milan/"
     },
     {
-      "raw_text": "פורסם לפני 9 שעות טיסות ללונדון דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $185",
-      "destination": "לונדון",
-      "price_usd": 185,
-      "url": "https://secretflights.co.il/flights-to-london/"
+      "raw_text": "פורסם לפני 7 שעות טיסות לבאקו ינואר 2027 פברואר 2027 $154",
+      "destination": "באקו",
+      "price_usd": 154,
+      "url": "https://secretflights.co.il/flights-to-baku"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות למדריד ינואר 2027 פברואר 2027 מרץ 2027 $193",
+      "raw_text": "פורסם לפני 3 ימים טיסות למדריד ינואר 2027 פברואר 2027 מרץ 2027 $189",
       "destination": "מדריד",
-      "price_usd": 193,
+      "price_usd": 189,
       "url": "https://secretflights.co.il/flights-to-madrid/"
     },
     {
-      "raw_text": "פורסם לפני 20 שעות טיסות לפורטו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $345",
-      "destination": "פורטו",
-      "price_usd": 345,
-      "url": "https://secretflights.co.il/flights-to-porto/"
+      "raw_text": "פורסם לפני יום 1 טיסות ללונדון דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $207",
+      "destination": "לונדון",
+      "price_usd": 207,
+      "url": "https://secretflights.co.il/flights-to-london/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות למרוקו ינואר 2027 פברואר 2027 $455",
-      "destination": "מרוקו",
-      "price_usd": 455,
-      "url": "https://secretflights.co.il/flights-to-morocco/"
+      "raw_text": "פורסם לפני 2 ימים טיסות לפורטו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $349",
+      "destination": "פורטו",
+      "price_usd": 349,
+      "url": "https://secretflights.co.il/flights-to-porto/"
     },
     {
       "raw_text": "פורסם לפני 2 ימים טיסות לסיישל אוגוסט 2027 $530",
@@ -58,21 +58,21 @@
       "url": "https://secretflights.co.il/flights-to-seychelles/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לתאילנד דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $703",
+      "raw_text": "פורסם לפני 2 ימים טיסות לתאילנד דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $708",
       "destination": "תאילנד",
-      "price_usd": 703,
+      "price_usd": 708,
       "url": "https://secretflights.co.il/flights-to-thailand/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לניו יורק דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $761",
+      "raw_text": "פורסם לפני שעה 1 טיסות לניו יורק אוקטובר 2026 ספטמבר 2027 $836",
       "destination": "ניו יורק",
-      "price_usd": 761,
+      "price_usd": 836,
       "url": "https://secretflights.co.il/flights-to-new-york/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות למיאמי דצמבר 2026 ינואר 2027 פברואר 2027 $851",
+      "raw_text": "פורסם לפני 3 ימים טיסות למיאמי דצמבר 2026 ינואר 2027 פברואר 2027 $855",
       "destination": "מיאמי",
-      "price_usd": 851,
+      "price_usd": 855,
       "url": "https://secretflights.co.il/flights-to-miami/"
     }
   ]
