@@ -1,78 +1,78 @@
 {
   "source": "https://secretflights.co.il/flight-deals/",
-  "updated_at": "2026-12-15T15:10:59.523022+00:00",
+  "updated_at": "2026-12-16T08:17:06.023633+00:00",
   "deals_count": 12,
   "deals": [
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות סופ\"ש מגוון חודשים $63",
+      "raw_text": "פורסם לפני 4 ימים טיסות סופ\"ש מגוון חודשים $63",
       "destination": "סופ\"ש",
       "price_usd": 63,
       "url": "https://secretflights.co.il/weekend-flights/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות למילאנו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $95",
+      "raw_text": "פורסם לפני 3 ימים טיסות למילאנו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $95",
       "destination": "מילאנו",
       "price_usd": 95,
       "url": "https://secretflights.co.il/flights-to-milan/"
     },
     {
-      "raw_text": "פורסם לפני 12 שעות טיסות לסיציליה אוגוסט 2027 $122",
+      "raw_text": "פורסם לפני 13 שעות טיסות לבודפשט ינואר 2027 פברואר 2027 מרץ 2027 $97",
+      "destination": "בודפשט",
+      "price_usd": 97,
+      "url": "https://secretflights.co.il/flights-to-budapest/"
+    },
+    {
+      "raw_text": "פורסם לפני יום 1 טיסות לסיציליה אוגוסט 2027 $140",
       "destination": "סיציליה",
-      "price_usd": 122,
+      "price_usd": 140,
       "url": "https://secretflights.co.il/flights-to-sicily/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לבאקו ינואר 2027 פברואר 2027 $154",
+      "raw_text": "פורסם לפני 2 ימים טיסות לבאקו ינואר 2027 פברואר 2027 $157",
       "destination": "באקו",
-      "price_usd": 154,
+      "price_usd": 157,
       "url": "https://secretflights.co.il/flights-to-baku"
     },
     {
-      "raw_text": "פורסם לפני 4 שעות טיסות לכרתים מאי 2027 יוני 2027 $166",
+      "raw_text": "פורסם לפני 20 שעות טיסות לכרתים מאי 2027 יוני 2027 $168",
       "destination": "כרתים",
-      "price_usd": 166,
+      "price_usd": 168,
       "url": "https://secretflights.co.il/flights-to-crete/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות ללונדון דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $207",
+      "raw_text": "פורסם לפני 3 ימים טיסות ללונדון דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $204",
       "destination": "לונדון",
-      "price_usd": 207,
+      "price_usd": 204,
       "url": "https://secretflights.co.il/flights-to-london/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לפורטו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $349",
+      "raw_text": "פורסם לפני 3 ימים טיסות לפורטו דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $345",
       "destination": "פורטו",
-      "price_usd": 349,
+      "price_usd": 345,
       "url": "https://secretflights.co.il/flights-to-porto/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לסיישל אוגוסט 2027 $532",
-      "destination": "סיישל",
-      "price_usd": 532,
-      "url": "https://secretflights.co.il/flights-to-seychelles/"
-    },
-    {
-      "raw_text": "פורסם לפני 8 דקות טיסות לסיאול יוני 2027 יולי 2027 אוגוסט 2027 $693",
+      "raw_text": "פורסם לפני 16 שעות טיסות לסיאול יוני 2027 יולי 2027 אוגוסט 2027 $693",
       "destination": "סיאול",
       "price_usd": 693,
       "url": "https://secretflights.co.il/flights-to-seoul/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לתאילנד דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $706",
+      "raw_text": "פורסם לפני 4 ימים טיסות לתאילנד דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $706",
       "destination": "תאילנד",
       "price_usd": 706,
       "url": "https://secretflights.co.il/flights-to-thailand/"
     },
     {
-      "raw_text": "פורסם לפני 20 שעות טיסות לבנגקוק נובמבר 2027 $732",
+      "raw_text": "פורסם לפני 2 ימים טיסות לבנגקוק נובמבר 2027 $731",
       "destination": "בנגקוק",
-      "price_usd": 732,
+      "price_usd": 731,
       "url": "https://secretflights.co.il/flights-to-bangkok/"
     },
     {
-      "raw_text": "פורסם לפני 23 שעות טיסות לניו יורק אוקטובר 2026 ספטמבר 2027 $834",
+      "raw_text": "פורסם לפני 2 ימים טיסות לניו יורק אוקטובר 2026 ספטמבר 2027 $836",
       "destination": "ניו יורק",
-      "price_usd": 834,
+      "price_usd": 836,
       "url": "https://secretflights.co.il/flights-to-new-york/"
     }
   ]
