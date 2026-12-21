@@ -1,16 +1,16 @@
 {
   "source": "https://secretflights.co.il/flight-deals/",
-  "updated_at": "2026-12-20T20:57:06.087983+00:00",
+  "updated_at": "2026-12-21T00:10:58.684313+00:00",
   "deals_count": 12,
   "deals": [
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לאתונה ינואר 2027 פברואר 2027 מרץ 2027 $108",
+      "raw_text": "פורסם לפני 2 ימים טיסות לאתונה ינואר 2027 פברואר 2027 מרץ 2027 $106",
       "destination": "אתונה",
-      "price_usd": 108,
+      "price_usd": 106,
       "url": "https://secretflights.co.il/flights-to-athens/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לרומא דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $109",
+      "raw_text": "פורסם לפני 4 ימים טיסות לרומא דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $109",
       "destination": "רומא",
       "price_usd": 109,
       "url": "https://secretflights.co.il/flights-to-rome/"
@@ -22,7 +22,7 @@
       "url": "https://secretflights.co.il/flights-to-tbilisi/"
     },
     {
-      "raw_text": "פורסם לפני 9 שעות טיסות לבטומי ינואר 2027 פברואר 2027 מרץ 2027 $159",
+      "raw_text": "פורסם לפני 13 שעות טיסות לבטומי ינואר 2027 פברואר 2027 מרץ 2027 $159",
       "destination": "בטומי",
       "price_usd": 159,
       "url": "https://secretflights.co.il/flights-to-batumi/"
@@ -34,7 +34,7 @@
       "url": "https://secretflights.co.il/flights-to-prague/"
     },
     {
-      "raw_text": "פורסם לפני 12 שעות טיסות לאיסלנד ינואר 2027 פברואר 2027 נובמבר 2027 $274",
+      "raw_text": "פורסם לפני 15 שעות טיסות לאיסלנד ינואר 2027 פברואר 2027 נובמבר 2027 $274",
       "destination": "איסלנד",
       "price_usd": 274,
       "url": "https://secretflights.co.il/flights-to-iceland/"
@@ -46,33 +46,33 @@
       "url": "https://secretflights.co.il/flights-to-madrid/"
     },
     {
-      "raw_text": "פורסם לפני 4 שעות טיסות למרקש ינואר 2027 פברואר 2027 $457",
+      "raw_text": "פורסם לפני 8 שעות טיסות למרקש ינואר 2027 פברואר 2027 $452",
       "destination": "מרקש",
-      "price_usd": 457,
+      "price_usd": 452,
       "url": "https://secretflights.co.il/flights-to-marrakech/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לסיישל דצמבר 2026 $459",
+      "raw_text": "פורסם לפני 2 ימים טיסות לסיישל דצמבר 2026 $463",
       "destination": "סיישל",
-      "price_usd": 459,
+      "price_usd": 463,
       "url": "https://secretflights.co.il/flights-to-seychelles/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לבנגקוק מאי 2027 יוני 2027 $616",
+      "raw_text": "פורסם לפני יום 1 טיסות לבנגקוק מאי 2027 יוני 2027 $615",
       "destination": "בנגקוק",
-      "price_usd": 616,
+      "price_usd": 615,
       "url": "https://secretflights.co.il/flights-to-bangkok/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לניו יורק דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $746",
+      "raw_text": "פורסם לפני 3 ימים טיסות לניו יורק דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $724",
       "destination": "ניו יורק",
-      "price_usd": 746,
+      "price_usd": 724,
       "url": "https://secretflights.co.il/flights-to-new-york/"
     },
     {
-      "raw_text": "פורסם לפני 4 ימים טיסות לוייטנאם דצמבר 2026 ינואר 2027 $924",
+      "raw_text": "פורסם לפני 4 ימים טיסות לוייטנאם דצמבר 2026 ינואר 2027 $910",
       "destination": "וייטנאם",
-      "price_usd": 924,
+      "price_usd": 910,
       "url": "https://secretflights.co.il/flights-to-vietnam/"
     }
   ]
