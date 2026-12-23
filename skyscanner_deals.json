@@ -1,17 +1,17 @@
 {
   "source": "Skyscanner (via Flights Scraper Sky API)",
   "from": "TLV",
-  "updated_at": "2026-12-22T13:07:36.987049+00:00",
+  "updated_at": "2026-12-23T12:50:46.122368+00:00",
   "deals_count": 97,
   "deals": [
     {
       "destination": "Cyprus",
-      "price_usd": 37.0,
+      "price_usd": 36.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/cy/"
     },
     {
       "destination": "Italy",
-      "price_usd": 40.0,
+      "price_usd": 38.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/it/"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "destination": "Hungary",
-      "price_usd": 50.0,
+      "price_usd": 51.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/hu/"
     },
     {
@@ -30,19 +30,34 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/bg/"
     },
     {
+      "destination": "Poland",
+      "price_usd": 53.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/pl/"
+    },
+    {
       "destination": "Romania",
       "price_usd": 55.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/ro/"
     },
     {
-      "destination": "Poland",
+      "destination": "Slovakia",
       "price_usd": 56.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/pl/"
+      "url": "https://www.skyscanner.net/transport/flights/tlv/sk/"
     },
     {
-      "destination": "Slovakia",
-      "price_usd": 58.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/sk/"
+      "destination": "Lithuania",
+      "price_usd": 59.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/lt/"
+    },
+    {
+      "destination": "United Kingdom",
+      "price_usd": 60.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/uk/"
+    },
+    {
+      "destination": "Spain",
+      "price_usd": 60.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/es/"
     },
     {
       "destination": "Albania",
@@ -55,29 +70,19 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/me/"
     },
     {
-      "destination": "Spain",
+      "destination": "Austria",
       "price_usd": 61.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/es/"
+      "url": "https://www.skyscanner.net/transport/flights/tlv/at/"
     },
     {
-      "destination": "Lithuania",
-      "price_usd": 62.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/lt/"
+      "destination": "Armenia",
+      "price_usd": 63.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/am/"
     },
     {
       "destination": "Germany",
       "price_usd": 64.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/de/"
-    },
-    {
-      "destination": "Austria",
-      "price_usd": 64.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/at/"
-    },
-    {
-      "destination": "United Kingdom",
-      "price_usd": 65.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/uk/"
     },
     {
       "destination": "Georgia",
@@ -90,29 +95,34 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/mt/"
     },
     {
+      "destination": "Morocco",
+      "price_usd": 66.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/ma/"
+    },
+    {
       "destination": "Serbia",
       "price_usd": 67.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/rs/"
     },
     {
-      "destination": "Armenia",
-      "price_usd": 68.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/am/"
-    },
-    {
-      "destination": "Morocco",
-      "price_usd": 69.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/ma/"
-    },
-    {
       "destination": "Moldova",
-      "price_usd": 70.0,
+      "price_usd": 68.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/md/"
     },
     {
       "destination": "France",
-      "price_usd": 70.0,
+      "price_usd": 69.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/fr/"
+    },
+    {
+      "destination": "Czechia",
+      "price_usd": 70.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/cz/"
+    },
+    {
+      "destination": "Portugal",
+      "price_usd": 70.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/pt/"
     },
     {
       "destination": "Sweden",
@@ -120,9 +130,9 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/se/"
     },
     {
-      "destination": "Portugal",
+      "destination": "Croatia",
       "price_usd": 72.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/pt/"
+      "url": "https://www.skyscanner.net/transport/flights/tlv/hr/"
     },
     {
       "destination": "North Macedonia",
@@ -130,9 +140,9 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/mk/"
     },
     {
-      "destination": "Croatia",
+      "destination": "Egypt",
       "price_usd": 75.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/hr/"
+      "url": "https://www.skyscanner.net/transport/flights/tlv/eg/"
     },
     {
       "destination": "Azerbaijan",
@@ -145,11 +155,6 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/be/"
     },
     {
-      "destination": "Czechia",
-      "price_usd": 76.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/cz/"
-    },
-    {
       "destination": "Denmark",
       "price_usd": 76.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/dk/"
@@ -160,23 +165,23 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/ie/"
     },
     {
-      "destination": "Switzerland",
-      "price_usd": 79.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/ch/"
-    },
-    {
-      "destination": "Egypt",
-      "price_usd": 80.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/eg/"
-    },
-    {
       "destination": "Netherlands",
-      "price_usd": 81.0,
+      "price_usd": 79.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/nl/"
     },
     {
+      "destination": "Switzerland",
+      "price_usd": 80.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/ch/"
+    },
+    {
+      "destination": "Latvia",
+      "price_usd": 81.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/lv/"
+    },
+    {
       "destination": "Estonia",
-      "price_usd": 82.0,
+      "price_usd": 81.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/ee/"
     },
     {
@@ -200,23 +205,18 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/tr/"
     },
     {
-      "destination": "Latvia",
-      "price_usd": 94.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/lv/"
-    },
-    {
-      "destination": "Finland",
-      "price_usd": 104.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/fi/"
-    },
-    {
       "destination": "Iceland",
-      "price_usd": 107.0,
+      "price_usd": 101.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/is/"
     },
     {
+      "destination": "Finland",
+      "price_usd": 105.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/fi/"
+    },
+    {
       "destination": "Slovenia",
-      "price_usd": 119.0,
+      "price_usd": 121.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/si/"
     },
     {
@@ -251,37 +251,37 @@
     },
     {
       "destination": "Uzbekistan",
-      "price_usd": 208.0,
+      "price_usd": 209.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/uz/"
     },
     {
       "destination": "India",
-      "price_usd": 214.0,
+      "price_usd": 216.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/in/"
     },
     {
-      "destination": "Tanzania",
-      "price_usd": 244.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/tz/"
-    },
-    {
       "destination": "Qatar",
-      "price_usd": 251.0,
+      "price_usd": 233.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/qa/"
     },
     {
+      "destination": "Tanzania",
+      "price_usd": 243.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/tz/"
+    },
+    {
       "destination": "Canada",
-      "price_usd": 287.0,
+      "price_usd": 277.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/ca/"
     },
     {
       "destination": "Singapore",
-      "price_usd": 288.0,
+      "price_usd": 292.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/sg/"
     },
     {
       "destination": "Ethiopia",
-      "price_usd": 305.0,
+      "price_usd": 304.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/et/"
     },
     {
@@ -290,9 +290,19 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/mv/"
     },
     {
+      "destination": "Thailand",
+      "price_usd": 321.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/th/"
+    },
+    {
       "destination": "Kenya",
       "price_usd": 323.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/ke/"
+    },
+    {
+      "destination": "United States",
+      "price_usd": 330.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/us/"
     },
     {
       "destination": "China",
@@ -300,54 +310,44 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/cn/"
     },
     {
-      "destination": "Philippines",
-      "price_usd": 333.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/ph/"
-    },
-    {
-      "destination": "Thailand",
-      "price_usd": 336.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/th/"
-    },
-    {
-      "destination": "Vietnam",
-      "price_usd": 349.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/vn/"
-    },
-    {
       "destination": "Nepal",
-      "price_usd": 350.0,
+      "price_usd": 333.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/np/"
     },
     {
       "destination": "Sri Lanka",
-      "price_usd": 353.0,
+      "price_usd": 334.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/lk/"
     },
     {
+      "destination": "Philippines",
+      "price_usd": 342.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/ph/"
+    },
+    {
+      "destination": "Vietnam",
+      "price_usd": 350.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/vn/"
+    },
+    {
+      "destination": "Taiwan",
+      "price_usd": 350.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/tw/"
+    },
+    {
       "destination": "Malaysia",
-      "price_usd": 354.0,
+      "price_usd": 353.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/my/"
     },
     {
       "destination": "Seychelles",
-      "price_usd": 354.0,
+      "price_usd": 353.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/sc/"
     },
     {
-      "destination": "United States",
-      "price_usd": 355.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/us/"
-    },
-    {
       "destination": "South Korea",
-      "price_usd": 359.0,
+      "price_usd": 372.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/kr/"
-    },
-    {
-      "destination": "Taiwan",
-      "price_usd": 365.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/tw/"
     },
     {
       "destination": "Japan",
@@ -371,12 +371,17 @@
     },
     {
       "destination": "Cambodia",
-      "price_usd": 417.0,
+      "price_usd": 408.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/kh/"
     },
     {
+      "destination": "Brazil",
+      "price_usd": 415.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/br/"
+    },
+    {
       "destination": "Uganda",
-      "price_usd": 426.0,
+      "price_usd": 422.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/ug/"
     },
     {
@@ -385,9 +390,9 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/za/"
     },
     {
-      "destination": "Brazil",
-      "price_usd": 444.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/br/"
+      "destination": "Dominican Republic",
+      "price_usd": 449.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/do/"
     },
     {
       "destination": "Chile",
@@ -400,9 +405,9 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/au/"
     },
     {
-      "destination": "Dominican Republic",
-      "price_usd": 459.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/do/"
+      "destination": "Costa Rica",
+      "price_usd": 462.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/cr/"
     },
     {
       "destination": "Ecuador",
@@ -425,19 +430,34 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/ve/"
     },
     {
-      "destination": "Costa Rica",
-      "price_usd": 487.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/cr/"
-    },
-    {
       "destination": "Mongolia",
       "price_usd": 493.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/mn/"
     },
     {
+      "destination": "Guatemala",
+      "price_usd": 493.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/gt/"
+    },
+    {
       "destination": "Uruguay",
-      "price_usd": 513.0,
+      "price_usd": 506.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/uy/"
+    },
+    {
+      "destination": "Colombia",
+      "price_usd": 513.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/co/"
+    },
+    {
+      "destination": "Argentina",
+      "price_usd": 519.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/ar/"
+    },
+    {
+      "destination": "Panama",
+      "price_usd": 520.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/pa/"
     },
     {
       "destination": "Bolivia",
@@ -445,19 +465,9 @@
       "url": "https://www.skyscanner.net/transport/flights/tlv/bo/"
     },
     {
-      "destination": "Colombia",
-      "price_usd": 550.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/co/"
-    },
-    {
-      "destination": "Panama",
-      "price_usd": 552.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/pa/"
-    },
-    {
-      "destination": "Argentina",
-      "price_usd": 560.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/ar/"
+      "destination": "Peru",
+      "price_usd": 541.0,
+      "url": "https://www.skyscanner.net/transport/flights/tlv/pe/"
     },
     {
       "destination": "Jamaica",
@@ -466,18 +476,8 @@
     },
     {
       "destination": "Cuba",
-      "price_usd": 565.0,
+      "price_usd": 564.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/cu/"
-    },
-    {
-      "destination": "Guatemala",
-      "price_usd": 602.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/gt/"
-    },
-    {
-      "destination": "Peru",
-      "price_usd": 615.0,
-      "url": "https://www.skyscanner.net/transport/flights/tlv/pe/"
     },
     {
       "destination": "New Zealand",
@@ -486,7 +486,7 @@
     },
     {
       "destination": "Madagascar",
-      "price_usd": 656.0,
+      "price_usd": 655.0,
       "url": "https://www.skyscanner.net/transport/flights/tlv/mg/"
     }
   ]
