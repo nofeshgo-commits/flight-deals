@@ -1,30 +1,36 @@
 {
   "source": "https://secretflights.co.il/flight-deals/",
-  "updated_at": "2026-12-24T01:01:14.790926+00:00",
+  "updated_at": "2026-12-24T09:41:07.568734+00:00",
   "deals_count": 12,
   "deals": [
     {
-      "raw_text": "פורסם לפני 15 שעות טיסות וויז אייר מגוון חודשים $64",
+      "raw_text": "פורסם לפני 24 שעות טיסות וויז אייר מגוון חודשים $63",
       "destination": "וויז אייר",
-      "price_usd": 64,
+      "price_usd": 63,
       "url": "https://secretflights.co.il/wizz-air-flights/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות למילאנו ינואר 2027 פברואר 2027 מרץ 2027 $86",
+      "raw_text": "פורסם לפני 3 ימים טיסות למילאנו ינואר 2027 פברואר 2027 מרץ 2027 $91",
       "destination": "מילאנו",
-      "price_usd": 86,
+      "price_usd": 91,
       "url": "https://secretflights.co.il/flights-to-milan/"
     },
     {
-      "raw_text": "פורסם לפני 10 שעות טיסות לסלוניקי מרץ 2027 אפריל 2027 מאי 2027 ספטמבר 2027 $111",
+      "raw_text": "פורסם לפני 7 שעות טיסות לאיטליה יולי 2027 אוקטובר 2027 $111",
+      "destination": "איטליה",
+      "price_usd": 111,
+      "url": "https://secretflights.co.il/flights-to-italy/"
+    },
+    {
+      "raw_text": "פורסם לפני 19 שעות טיסות לסלוניקי מרץ 2027 אפריל 2027 מאי 2027 ספטמבר 2027 $111",
       "destination": "סלוניקי",
       "price_usd": 111,
       "url": "https://secretflights.co.il/flights-to-thessaloniki/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לרודוס אפריל 2027 מאי 2027 יוני 2027 $149",
+      "raw_text": "פורסם לפני 3 ימים טיסות לרודוס אפריל 2027 מאי 2027 יוני 2027 $152",
       "destination": "רודוס",
-      "price_usd": 149,
+      "price_usd": 152,
       "url": "https://secretflights.co.il/flights-to-rhodes/"
     },
     {
@@ -34,45 +40,39 @@
       "url": "https://secretflights.co.il/flights-to-bucharest/"
     },
     {
-      "raw_text": "פורסם לפני 5 שעות טיסות לפריז ינואר 2027 פברואר 2027 $184",
+      "raw_text": "פורסם לפני 15 שעות טיסות לפריז ינואר 2027 פברואר 2027 $184",
       "destination": "פריז",
       "price_usd": 184,
       "url": "https://secretflights.co.il/flights-to-paris/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות למדריד ינואר 2027 פברואר 2027 מרץ 2027 $204",
+      "raw_text": "פורסם לפני 2 ימים טיסות למדריד ינואר 2027 פברואר 2027 מרץ 2027 $203",
       "destination": "מדריד",
-      "price_usd": 204,
+      "price_usd": 203,
       "url": "https://secretflights.co.il/flights-to-madrid/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לפורטוגל אוקטובר 2027 $330",
+      "raw_text": "פורסם לפני 2 ימים טיסות לפורטוגל אוקטובר 2027 $329",
       "destination": "פורטוגל",
-      "price_usd": 330,
+      "price_usd": 329,
       "url": "https://secretflights.co.il/flights-to-portugal/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות למרקש ינואר 2027 פברואר 2027 $452",
-      "destination": "מרקש",
-      "price_usd": 452,
-      "url": "https://secretflights.co.il/flights-to-marrakech/"
-    },
-    {
-      "raw_text": "פורסם לפני 2 ימים טיסות לבוסטון דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $752",
-      "destination": "בוסטון",
-      "price_usd": 752,
-      "url": "https://secretflights.co.il/flights-to-boston/"
-    },
-    {
-      "raw_text": "פורסם לפני יום 1 טיסות לבנגקוק פברואר 2027 $775",
+      "raw_text": "פורסם לפני 2 ימים טיסות לבנגקוק פברואר 2027 $720",
       "destination": "בנגקוק",
-      "price_usd": 775,
+      "price_usd": 720,
       "url": "https://secretflights.co.il/flights-to-bangkok/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לבואנוס איירס מגוון חודשים $1373",
+      "raw_text": "פורסם לפני 3 ימים טיסות לבוסטון דצמבר 2026 ינואר 2027 פברואר 2027 מרץ 2027 $730",
+      "destination": "בוסטון",
+      "price_usd": 730,
+      "url": "https://secretflights.co.il/flights-to-boston/"
+    },
+    {
+      "raw_text": "פורסם לפני 2 ימים טיסות לבואנוס איירס מגוון חודשים $1376",
       "destination": "בואנוס איירס",
-      "price_usd": 1373,
+      "price_usd": 1376,
       "url": "https://secretflights.co.il/flights-to-buenos-aires/"
     }
   ]
