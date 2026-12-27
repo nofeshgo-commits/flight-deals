@@ -1,40 +1,28 @@
 {
   "source": "https://secretflights.co.il/flight-deals/",
-  "updated_at": "2026-12-27T12:25:19.184787+00:00",
+  "updated_at": "2026-12-27T19:19:48.160391+00:00",
   "deals_count": 12,
   "deals": [
     {
-      "raw_text": "פורסם לפני 18 שעות חברות תעופה ישראליות מגוון חודשים $90",
+      "raw_text": "פורסם לפני יום 1 חברות תעופה ישראליות מגוון חודשים $90",
       "destination": null,
       "price_usd": 90,
       "url": "https://secretflights.co.il/israeli-airlines"
     },
     {
-      "raw_text": "פורסם לפני שעה 1 טיסות לונציה ינואר 2027 פברואר 2027 מרץ 2027 $110",
+      "raw_text": "פורסם לפני 8 שעות טיסות לונציה ינואר 2027 פברואר 2027 מרץ 2027 $110",
       "destination": "ונציה",
       "price_usd": 110,
       "url": "https://secretflights.co.il/flights-to-venice/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לאתונה ינואר 2027 פברואר 2027 מרץ 2027 $114",
-      "destination": "אתונה",
-      "price_usd": 114,
-      "url": "https://secretflights.co.il/flights-to-athens/"
-    },
-    {
-      "raw_text": "פורסם לפני 3 ימים טיסות לבאקו ינואר 2027 פברואר 2027 $155",
-      "destination": "באקו",
-      "price_usd": 155,
-      "url": "https://secretflights.co.il/flights-to-baku"
-    },
-    {
-      "raw_text": "פורסם לפני יום 1 טיסות ללונדון ינואר 2027 פברואר 2027 מרץ 2027 $168",
+      "raw_text": "פורסם לפני 2 ימים טיסות ללונדון ינואר 2027 פברואר 2027 מרץ 2027 $168",
       "destination": "לונדון",
       "price_usd": 168,
       "url": "https://secretflights.co.il/flights-to-london/"
     },
     {
-      "raw_text": "פורסם לפני 8 שעות טיסות לפראג ינואר 2027 פברואר 2027 מרץ 2027 $190",
+      "raw_text": "פורסם לפני 15 שעות טיסות לפראג ינואר 2027 פברואר 2027 מרץ 2027 $190",
       "destination": "פראג",
       "price_usd": 190,
       "url": "https://secretflights.co.il/flights-to-prague/"
@@ -46,22 +34,34 @@
       "url": "https://secretflights.co.il/etihad-flights/"
     },
     {
+      "raw_text": "פורסם לפני 3 שעות טיסות ללפלנד ינואר 2027 $386",
+      "destination": "לפלנד",
+      "price_usd": 386,
+      "url": "https://secretflights.co.il/flights-to-lapland/"
+    },
+    {
       "raw_text": "פורסם לפני יום 1 טיסות ליעדי תרמילאים מגוון חודשים $470",
       "destination": "יעדי תרמילאים",
       "price_usd": 470,
       "url": "https://secretflights.co.il/backpacker-destinations"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לניו יורק אפריל 2027 $727",
-      "destination": "ניו יורק",
-      "price_usd": 727,
-      "url": "https://secretflights.co.il/flights-to-new-york/"
+      "raw_text": "פורסם לפני 2 שעות טיסות לסיישל מגוון חודשים $533",
+      "destination": "סיישל",
+      "price_usd": 533,
+      "url": "https://secretflights.co.il/flights-to-seychelles/"
     },
     {
-      "raw_text": "פורסם לפני 22 שעות טיסות לתאילנד ספטמבר 2026 אוקטובר 2027 נובמבר 2027 $729",
+      "raw_text": "פורסם לפני יום 1 טיסות לתאילנד ספטמבר 2026 אוקטובר 2027 נובמבר 2027 $730",
       "destination": "תאילנד",
-      "price_usd": 729,
+      "price_usd": 730,
       "url": "https://secretflights.co.il/flights-to-thailand/"
+    },
+    {
+      "raw_text": "פורסם לפני 24 דקות טיסות ליפן ינואר 2027 פברואר 2027 מרץ 2027 $912",
+      "destination": "יפן",
+      "price_usd": 912,
+      "url": "https://secretflights.co.il/flights-to-japan/"
     },
     {
       "raw_text": "פורסם לפני 2 ימים טיסות במחלקת עסקים ינואר 2027 פברואר 2027 $954",
@@ -70,9 +70,9 @@
       "url": "https://secretflights.co.il/business-class-flights/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות ללוס אנג'לס יולי 2027 $956",
+      "raw_text": "פורסם לפני 2 ימים טיסות ללוס אנג'לס יולי 2027 $998",
       "destination": "לוס אנג'לס",
-      "price_usd": 956,
+      "price_usd": 998,
       "url": "https://secretflights.co.il/flights-to-los-angeles/"
     }
   ]
