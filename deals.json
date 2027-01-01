@@ -1,10 +1,10 @@
 {
   "source": "https://secretflights.co.il/flight-deals/",
-  "updated_at": "2026-12-31T19:18:15.009764+00:00",
+  "updated_at": "2027-01-01T01:45:04.956557+00:00",
   "deals_count": 12,
   "deals": [
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות טארום מגוון חודשים $70",
+      "raw_text": "פורסם לפני 4 ימים טיסות טארום מגוון חודשים $70",
       "destination": "טארום",
       "price_usd": 70,
       "url": "https://secretflights.co.il/tarom-flights/"
@@ -22,57 +22,57 @@
       "url": "https://secretflights.co.il/flights-to-madrid/"
     },
     {
-      "raw_text": "פורסם לפני 3 ימים טיסות לבודפשט ינואר 2027 פברואר 2027 מרץ 2027 $115",
+      "raw_text": "פורסם לפני 3 ימים טיסות לבודפשט ינואר 2027 פברואר 2027 מרץ 2027 $116",
       "destination": "בודפשט",
-      "price_usd": 115,
+      "price_usd": 116,
       "url": "https://secretflights.co.il/flights-to-budapest/"
     },
     {
-      "raw_text": "פורסם לפני 3 שעות טיסות עד $127 מגוון חודשים",
+      "raw_text": "פורסם לפני 9 שעות טיסות עד $127 מגוון חודשים",
       "destination": "עד",
       "price_usd": 127,
       "url": "https://secretflights.co.il/flights-up-to-127/"
     },
     {
-      "raw_text": "פורסם לפני 10 שעות טיסות ללרנקה יוני 2027 יולי 2027 $131",
+      "raw_text": "פורסם לפני 17 שעות טיסות ללרנקה יוני 2027 יולי 2027 $132",
       "destination": "לרנקה",
-      "price_usd": 131,
+      "price_usd": 132,
       "url": "https://secretflights.co.il/flights-to-larnaca/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות לאלבניה אפריל 2027 מאי 2027 יוני 2027 $157",
+      "raw_text": "פורסם לפני 2 ימים טיסות לאלבניה אפריל 2027 מאי 2027 יוני 2027 $158",
       "destination": "אלבניה",
-      "price_usd": 157,
+      "price_usd": 158,
       "url": "https://secretflights.co.il/flights-to-albania/"
     },
     {
-      "raw_text": "פורסם לפני 13 שעות טיסות לוינה ינואר 2027 פברואר 2027 $181",
+      "raw_text": "פורסם לפני 19 שעות טיסות לוינה ינואר 2027 פברואר 2027 $178",
       "destination": "וינה",
-      "price_usd": 181,
+      "price_usd": 178,
       "url": "https://secretflights.co.il/flights-to-vienna/"
     },
     {
-      "raw_text": "פורסם לפני יום 1 טיסות אתיופיאן איירליינס מגוון חודשים $513",
+      "raw_text": "פורסם לפני יום 1 טיסות אתיופיאן איירליינס מגוון חודשים $516",
       "destination": "אתיופיאן איירליינס",
-      "price_usd": 513,
+      "price_usd": 516,
       "url": "https://secretflights.co.il/ethiopian-airlines-flights/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לבנגקוק ינואר 2027 פברואר 2027 $536",
+      "raw_text": "פורסם לפני 2 ימים טיסות לבנגקוק ינואר 2027 פברואר 2027 $535",
       "destination": "בנגקוק",
-      "price_usd": 536,
+      "price_usd": 535,
       "url": "https://secretflights.co.il/flights-to-bangkok/"
     },
     {
-      "raw_text": "פורסם לפני 3 שעות טיסות לניו יורק פברואר 2027 מרץ 2027 $617",
+      "raw_text": "פורסם לפני 10 שעות טיסות לניו יורק פברואר 2027 מרץ 2027 $617",
       "destination": "ניו יורק",
       "price_usd": 617,
       "url": "https://secretflights.co.il/flights-to-new-york/"
     },
     {
-      "raw_text": "פורסם לפני 2 ימים טיסות לסרי לנקה ינואר 2027 פברואר 2027 מרץ 2027 $695",
+      "raw_text": "פורסם לפני 3 ימים טיסות לסרי לנקה ינואר 2027 פברואר 2027 מרץ 2027 $692",
       "destination": "סרי לנקה",
-      "price_usd": 695,
+      "price_usd": 692,
       "url": "https://secretflights.co.il/flights-to-sri-lanka/"
     }
   ]
